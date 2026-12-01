@@ -1,28 +1,24 @@
 {
   "_README": "Big Sarge's weekly Miami update. Top level = Dolphins; 'hurricanes' = Canes card. Body items can be plain paragraphs or {label, text}. Rebuild: python3 tools/build_2026.py games.csv index.html. Leave a body empty and that card doesn't render.",
-  "week": "Week 11",
-  "dateRange": "Nov 22, 2026",
-  "headline": "Bills 26, Dolphins 9",
-  "record": "1-9",
+  "week": "Week 12",
+  "dateRange": "Nov 29, 2026",
+  "headline": "Jets 23, Dolphins 12",
+  "record": "1-10",
   "body": [
     {
-      "label": "Turning points",
-      "text": "Buffalo built a 20–3 lead before Miami’s defense forced back-to-back interceptions late in the first half — but the offense turned those takeaways into just three points. Miami closed to 20–9 after halftime, then Buffalo stuffed Kyle McCord on fourth-and-2 to end the comeback."
+      "label": "The result",
+      "text": "Miami came home, drew a Jets team it was favored to beat, and lost 23–12. No touchdowns-to-nowhere drama — just another game decided before the fourth quarter. Loss number ten."
     },
     {
-      "label": "Standouts",
-      "text": "Rookie Jacob Rodriguez had 13 tackles and an interception. Zayne Anderson added 11 tackles, a pick and a sack. Ollie Gordon II averaged 6.3 yards a carry for 69 yards."
-    },
-    {
-      "label": "Injury/roster news",
-      "text": "Chris Bell briefly left with a chest injury but returned. Punter Bradley Pinion and receiver Jared Wayne were out, and Malik Willis remains on injured reserve with a groin/core injury."
+      "label": "Where it stands",
+      "text": "1–10. Double-digit losses with the calendar not even turned to December’s stretch. This is officially a lost season; the only question left is what’s worth salvaging from it."
     },
     {
       "label": "Big Sarge's take",
-      "text": "Two picks off Josh Allen, three sacks, and the defense gave you every chance — and the offense answered with 185 yards and zero touchdowns. You can’t keep asking that defense to win games the offense refuses to show up for. The gap between the two units is the whole story of this season now."
+      "text": "You don’t get to pick your schedule, but you do get to show up at home against a team in the same boat — and Miami didn’t. Twelve points, one more game you were supposed to be in and weren’t. Evaluate the young players, play the ones with a future, and stop pretending wins are coming. Denver next, and that one’s going to be ugly."
     }
   ],
-  "next": "New York Jets at Miami — Sunday, Nov 29, 1:00 PM ET on CBS",
+  "next": "At Denver Broncos — Sunday, Dec 6, 4:05 PM ET",
   "hurricanes": {
     "dateRange": "Nov 21, 2026",
     "headline": "No. 7 Miami 28, Virginia Tech 20",
