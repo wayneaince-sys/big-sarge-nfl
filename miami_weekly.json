@@ -6,41 +6,45 @@
   "record": "1-10",
   "body": [
     {
-      "label": "The result",
-      "text": "Miami came home, drew a Jets team it was favored to beat, and lost 23–12. No touchdowns-to-nowhere drama — just another game decided before the fourth quarter. Loss number ten."
+      "label": "Turning points",
+      "text": "A 54-yard touchdown pass and a 93-yard kickoff return built the Jets a 17–3 halftime lead. Miami clawed within 17–6, but Kyle McCord’s fourth-quarter interception set up another New York field goal. The Dolphins committed nine penalties and didn’t reach the end zone until the final two minutes."
     },
     {
-      "label": "Where it stands",
-      "text": "1–10. Double-digit losses with the calendar not even turned to December’s stretch. This is officially a lost season; the only question left is what’s worth salvaging from it."
+      "label": "Standouts",
+      "text": "Ollie Gordon II ran for 65 yards on 16 carries. Rookie linebacker Jacob Rodriguez had nine tackles and passed 100 for the season — Miami’s first rookie to hit that mark since Zach Thomas in 1996. McCord went 27-of-40 for 218 yards, a touchdown and two picks."
+    },
+    {
+      "label": "Roster and injuries",
+      "text": "Receiver Malik Washington was carted off with an apparent knee injury. Malik Willis stays on IR with a groin injury. Ronnie Harrison Jr. was activated pregame; Julius Brents, Bradley Pinion and Jared Wayne were inactive hurt."
     },
     {
       "label": "Big Sarge's take",
-      "text": "You don’t get to pick your schedule, but you do get to show up at home against a team in the same boat — and Miami didn’t. Twelve points, one more game you were supposed to be in and weren’t. Evaluate the young players, play the ones with a future, and stop pretending wins are coming. Denver next, and that one’s going to be ugly."
+      "text": "That rookie Rodriguez is the one bright spot — first Dolphin since Zach Thomas to crack 100 tackles as a rookie, and the kid plays like his hair’s on fire. Build around that. The rest of it? A 93-yard kick return, nine penalties, two more McCord picks, and no end zone until garbage time. Five straight losses. Play the kids and get to the bye for competence they call an offseason."
     }
   ],
-  "next": "At Denver Broncos — Sunday, Dec 6, 4:05 PM ET",
+  "next": "At Denver Broncos — Sunday, Dec 6, 4:05 PM ET on Fox",
   "hurricanes": {
-    "dateRange": "Nov 21, 2026",
-    "headline": "No. 7 Miami 28, Virginia Tech 20",
-    "record": "10-1",
+    "dateRange": "Nov 28, 2026",
+    "headline": "Miami 45, Boston College 11",
+    "record": "11-1",
     "body": [
       {
         "label": "Turning points",
-        "text": "Miami fell behind 14–0 after an early Darian Mensah interception. Jake Weinberg’s school-record 59-yard field goal cut the halftime deficit to three, then Mark Fletcher Jr. capped a 17-play, 90-yard drive for Miami’s first lead and added an 11-yard insurance touchdown."
+        "text": "Boston College turned an opening Miami fumble into a 3–0 lead — then the Hurricanes ripped off 31 straight, including four Darian Mensah touchdown passes before halftime. Two interceptions produced 14 points and the defense piled up five sacks and eight tackles for loss."
       },
       {
         "label": "Standouts",
-        "text": "Fletcher ran for three touchdowns. Mensah shook off two interceptions to throw for 241 yards, and Cooper Barkate caught seven for 72. Weinberg’s 59-yarder broke Miami’s previous record of 57."
+        "text": "Mensah went 29-of-40 for five touchdowns. Cooper Barkate caught eight for 113 and two scores, Daylyn Upshaw racked up 173 yards, and Vandrevius Jacobs added 101 and two touchdowns — three 100-yard receivers with the leading playmaker still out."
       },
       {
-        "label": "Injury news",
-        "text": "Fletcher showed no lingering effects from the lower-body issue that limited him against Duke. Malachi Toney remained out after ankle surgery; no significant new injury was reported."
+        "label": "Roster and injuries",
+        "text": "Malachi Toney warmed up but stayed out recovering from ankle surgery; his progress is encouraging heading into the title game. No major new injury reported from Saturday."
       },
       {
         "label": "Big Sarge's take",
-        "text": "Ten and one, 8–0 in the league, and a spot in the ACC Championship Game — first one since 2017. That’s a program back where it belongs. But spot elite teams 14–0 in the playoff and you won’t climb out. Start faster, protect the ball, and this team can play with anybody. Keep digging holes and January gets short."
+        "text": "Eleven and one, 9–0 in the league, and the first 11-win regular season since 2003 — with the best receiver still in street clothes. When your depth hangs 45 on a conference opponent and three guys go over 100, you’re not a fluke, you’re a team. Now go win the hardware. Wake Forest in Charlotte — you already beat them 33–20 in September. Finish it."
       }
     ],
-    "next": "Boston College at Miami — Saturday, Nov 28, noon ET on ESPN; then Wake Forest for the ACC Championship on Dec 5."
+    "next": "Wake Forest in the ACC Championship Game — Saturday, Dec 5, noon ET on ABC, at Bank of America Stadium in Charlotte (Miami won the Sept meeting 33–20)."
   }
 }
