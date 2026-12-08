@@ -1,28 +1,24 @@
 {
   "_README": "Big Sarge's weekly Miami update. Top level = Dolphins; 'hurricanes' = Canes card. Body items can be plain paragraphs or {label, text}. Rebuild: python3 tools/build_2026.py games.csv index.html. Leave a body empty and that card doesn't render.",
-  "week": "Week 12",
-  "dateRange": "Nov 29, 2026",
-  "headline": "Jets 23, Dolphins 12",
-  "record": "1-10",
+  "week": "Week 13",
+  "dateRange": "Dec 6, 2026",
+  "headline": "Broncos 41, Dolphins 10",
+  "record": "1-11",
   "body": [
     {
-      "label": "Turning points",
-      "text": "A 54-yard touchdown pass and a 93-yard kickoff return built the Jets a 17–3 halftime lead. Miami clawed within 17–6, but Kyle McCord’s fourth-quarter interception set up another New York field goal. The Dolphins committed nine penalties and didn’t reach the end zone until the final two minutes."
+      "label": "The result",
+      "text": "Called it ugly, and it was. Denver ran Miami out of the building 41–10 — never close, never in doubt. Six straight losses, eleven on the year."
     },
     {
-      "label": "Standouts",
-      "text": "Ollie Gordon II ran for 65 yards on 16 carries. Rookie linebacker Jacob Rodriguez had nine tackles and passed 100 for the season — Miami’s first rookie to hit that mark since Zach Thomas in 1996. McCord went 27-of-40 for 218 yards, a touchdown and two picks."
-    },
-    {
-      "label": "Roster and injuries",
-      "text": "Receiver Malik Washington was carted off with an apparent knee injury. Malik Willis stays on IR with a groin injury. Ronnie Harrison Jr. was activated pregame; Julius Brents, Bradley Pinion and Jared Wayne were inactive hurt."
+      "label": "Where it stands",
+      "text": "1–11. The altitude didn’t help, but neither did anything else. A 31-point road beatdown is the kind of game that gets people fired, and probably will."
     },
     {
       "label": "Big Sarge's take",
-      "text": "That rookie Rodriguez is the one bright spot — first Dolphin since Zach Thomas to crack 100 tackles as a rookie, and the kid plays like his hair’s on fire. Build around that. The rest of it? A 93-yard kick return, nine penalties, two more McCord picks, and no end zone until garbage time. Five straight losses. Play the kids and get to the bye for competence they call an offseason."
+      "text": "Nothing to dress up. When you lose by 31 to a playoff team, the tape tells on everybody — coaches, front office, the whole operation. The season’s been over for a month; now it’s about January decisions. Who’s staying, who’s calling the plays next year, and which young guys get a real look in the last four games. Chicago comes to town next — play the kids and find out something."
     }
   ],
-  "next": "At Denver Broncos — Sunday, Dec 6, 4:05 PM ET on Fox",
+  "next": "Chicago Bears at Miami — Sunday, Dec 13, 1:00 PM ET",
   "hurricanes": {
     "dateRange": "Nov 28, 2026",
     "headline": "Miami 45, Boston College 11",

@@ -579,5 +579,65 @@
   "2026_13_DAL_SEA": {
     "team": "SEA",
     "line": 6.5
+  },
+  "2026_14_MIN_NE": {
+    "team": "MIN",
+    "line": -5.5
+  },
+  "2026_14_TB_BAL": {
+    "team": "BAL",
+    "line": 2.5
+  },
+  "2026_14_NO_CAR": {
+    "team": "CAR",
+    "line": 5.5
+  },
+  "2026_14_KC_CIN": {
+    "team": "KC",
+    "line": -3.0
+  },
+  "2026_14_ATL_CLE": {
+    "team": "CLE",
+    "line": 4.5
+  },
+  "2026_14_TEN_DET": {
+    "team": "DET",
+    "line": 8.5
+  },
+  "2026_14_CHI_MIA": {
+    "team": "MIA",
+    "line": -16.5
+  },
+  "2026_14_DEN_NYJ": {
+    "team": "DEN",
+    "line": -3.0
+  },
+  "2026_14_IND_PHI": {
+    "team": "PHI",
+    "line": 3.0
+  },
+  "2026_14_HOU_WAS": {
+    "team": "HOU",
+    "line": -2.5
+  },
+  "2026_14_LAC_LV": {
+    "team": "LAC",
+    "line": 3.5
+  },
+  "2026_14_NYG_SEA": {
+    "team": "SEA",
+    "line": 7.0
+  },
+  "2026_14_LAR_SF": {
+    "team": "SF",
+    "line": 5.5
+  },
+  "2026_14_BUF_GB": {
+    "team": "BUF",
+    "line": -2.5
+  },
+  "2026_14_PIT_JAX": {
+    "team": "JAX",
+    "line": 6.5
   }
 }
