@@ -639,5 +639,69 @@
   "2026_14_PIT_JAX": {
     "team": "JAX",
     "line": 6.5
+  },
+  "2026_15_SF_LAC": {
+    "team": "LAC",
+    "line": -11.5
+  },
+  "2026_15_SEA_PHI": {
+    "team": "PHI",
+    "line": -11.5
+  },
+  "2026_15_CHI_BUF": {
+    "team": "BUF",
+    "line": 2.5
+  },
+  "2026_15_CIN_CAR": {
+    "team": "CIN",
+    "line": -3.5
+  },
+  "2026_15_MIA_GB": {
+    "team": "MIA",
+    "line": 13.5
+  },
+  "2026_15_JAX_HOU": {
+    "team": "HOU",
+    "line": 1.5
+  },
+  "2026_15_CLE_NYG": {
+    "team": "NYG",
+    "line": 2.5
+  },
+  "2026_15_BAL_PIT": {
+    "team": "BAL",
+    "line": 2.5
+  },
+  "2026_15_NO_TB": {
+    "team": "TB",
+    "line": 6.5
+  },
+  "2026_15_IND_TEN": {
+    "team": "IND",
+    "line": -1.5
+  },
+  "2026_15_ATL_WAS": {
+    "team": "WAS",
+    "line": 5.5
+  },
+  "2026_15_NYJ_ARI": {
+    "team": "NYJ",
+    "line": -3.5
+  },
+  "2026_15_DAL_LAR": {
+    "team": "LAR",
+    "line": 3.5
+  },
+  "2026_15_DEN_LV": {
+    "team": "DEN",
+    "line": -6.5
+  },
+  "2026_15_DET_MIN": {
+    "team": "MIN",
+    "line": 3.5
+  },
+  "2026_15_NE_KC": {
+    "team": "NE",
+    "line": 10.5
   }
 }

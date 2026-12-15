@@ -1,24 +1,24 @@
 {
   "_README": "Big Sarge's weekly Miami update. Top level = Dolphins; 'hurricanes' = Canes card. Body items can be plain paragraphs or {label, text}. Rebuild: python3 tools/build_2026.py games.csv index.html. Leave a body empty and that card doesn't render.",
-  "week": "Week 13",
-  "dateRange": "Dec 6, 2026",
-  "headline": "Broncos 41, Dolphins 10",
-  "record": "1-11",
+  "week": "Week 14",
+  "dateRange": "Dec 13, 2026",
+  "headline": "Bears 29, Dolphins 23",
+  "record": "1-12",
   "body": [
     {
       "label": "The result",
-      "text": "Called it ugly, and it was. Denver ran Miami out of the building 41–10 — never close, never in doubt. Six straight losses, eleven on the year."
+      "text": "Miami hosted Chicago as a big home underdog and lost 29–23 — a one-score game into the final minutes, closer than the line and closer than the record. Loss number twelve, seven in a row."
     },
     {
       "label": "Where it stands",
-      "text": "1–11. The altitude didn’t help, but neither did anything else. A 31-point road beatdown is the kind of game that gets people fired, and probably will."
+      "text": "1–12. The wins aren’t coming, but the effort in this one was there against a better team. Small comfort in a lost year, but it’s not nothing."
     },
     {
       "label": "Big Sarge's take",
-      "text": "Nothing to dress up. When you lose by 31 to a playoff team, the tape tells on everybody — coaches, front office, the whole operation. The season’s been over for a month; now it’s about January decisions. Who’s staying, who’s calling the plays next year, and which young guys get a real look in the last four games. Chicago comes to town next — play the kids and find out something."
+      "text": "Here’s the strange thing about a 1–12 team: they played Chicago tougher than the scoreboard says, and tougher than a quit team ever would. That tells me the locker room hasn’t folded, even if the season has. Keep that fight, keep playing the young guys, and you’ve got something to build on. Green Bay next — another tall order, but show up like you did here."
     }
   ],
-  "next": "Chicago Bears at Miami — Sunday, Dec 13, 1:00 PM ET",
+  "next": "At Green Bay Packers — Sunday, Dec 20, 1:00 PM ET",
   "hurricanes": {
     "dateRange": "Nov 28, 2026",
     "headline": "Miami 45, Boston College 11",
