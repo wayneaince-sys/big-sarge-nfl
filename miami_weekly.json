@@ -1,28 +1,24 @@
 {
   "_README": "Big Sarge's weekly Miami update. Top level = Dolphins; 'hurricanes' = Canes card. Body items can be plain paragraphs or {label, text}. Rebuild: python3 tools/build_2026.py games.csv index.html. Leave a body empty and that card doesn't render.",
-  "week": "Week 14",
-  "dateRange": "Dec 13, 2026",
-  "headline": "Bears 29, Dolphins 23",
-  "record": "1-12",
+  "week": "Week 15",
+  "dateRange": "Dec 20, 2026",
+  "headline": "Packers 28, Dolphins 7",
+  "record": "1-13",
   "body": [
     {
-      "label": "Turning points",
-      "text": "Chicago’s 58-yard touchdown — off a deflected pass wrestled away from a Miami defender — stretched the Bears’ lead to 26–13. Miami answered to make it 26–20 and Jacob Rodriguez picked off Caleb Williams, but the Dolphins couldn’t cash in: their next three drives ended in a punt and two failed fourth downs."
+      "label": "The result",
+      "text": "Another cold-weather road trip, another blowout — Green Bay handled Miami 28–7. The one bright spot from the Chicago game didn’t carry north; this one was over by the third quarter. Loss number thirteen, eight straight."
     },
     {
-      "label": "Standouts",
-      "text": "Kyle McCord went 24-of-44 for a career-high 315 yards, a touchdown and no picks. Kevin Coleman Jr. led the receivers with 70 yards. Jordyn Brooks had nine tackles, and Chop Robinson’s seventh sack set a new career high."
-    },
-    {
-      "label": "Roster and injuries",
-      "text": "Ollie Gordon II sat with an ankle injury, opening carries for Kaytron Allen and Jaylen Wright. Malik Willis, Jared Wayne and Trey Moore were out; tackle Austin Jackson went in doubtful. No major new injury reported."
+      "label": "Where it stands",
+      "text": "1–13. Two games left and the only drama is draft order and who’s back next year. At this point every snap is an audition."
     },
     {
       "label": "Big Sarge's take",
-      "text": "A turnover-free 315 from McCord, a career-high sack for Chop Robinson, a Rodriguez interception — and it still didn’t add up to a win, because Miami couldn’t finish a drive to save its life. That’s the season in one game: enough pieces to compete, not enough to close. But the fight’s real. Green Bay next."
+      "text": "I said after Chicago the fight was still there — and then they go to Lambeau and get run off the field. That’s the maddening part of a 1–13 team: they’ll show you something one week and nothing the next. Can’t build on that kind of inconsistency, which is why the whole staff is probably coaching for their jobs. Chargers at home next, then the finale. Play it out with pride."
     }
   ],
-  "next": "At Green Bay Packers — Sunday, Dec 20, 1:00 PM ET on Fox",
+  "next": "Los Angeles Chargers at Miami — Sunday, Dec 27, 1:00 PM ET",
   "hurricanes": {
     "dateRange": "CFP first round — Dec 19, 2026",
     "headline": "No. 7 seed Miami hosts No. 10 Texas Tech (CFP Round 1)",
