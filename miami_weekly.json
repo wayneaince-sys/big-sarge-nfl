@@ -1,24 +1,24 @@
 {
   "_README": "Big Sarge's weekly Miami update. Top level = Dolphins; 'hurricanes' = Canes card. Body items can be plain paragraphs or {label, text}. Rebuild: python3 tools/build_2026.py games.csv index.html. Leave a body empty and that card doesn't render.",
-  "week": "Week 15",
-  "dateRange": "Dec 20, 2026",
-  "headline": "Packers 28, Dolphins 7",
-  "record": "1-13",
+  "week": "Week 16",
+  "dateRange": "Dec 27, 2026",
+  "headline": "Chargers 22, Dolphins 20",
+  "record": "1-14",
   "body": [
     {
       "label": "The result",
-      "text": "Another cold-weather road trip, another blowout — Green Bay handled Miami 28–7. The one bright spot from the Chicago game didn’t carry north; this one was over by the third quarter. Loss number thirteen, eight straight."
+      "text": "A tight one at home — the Chargers edged Miami 22–20 in a two-point game that went down to the final possession. Different animal than the Green Bay blowout a week earlier: this time the Dolphins hung around and had a chance late against a playoff-caliber opponent. Loss number fourteen, nine straight."
     },
     {
       "label": "Where it stands",
-      "text": "1–13. Two games left and the only drama is draft order and who’s back next year. At this point every snap is an audition."
+      "text": "1–14. One game left after a short turnaround. Nothing on the line in the standings but pride and evaluation — every rep from here is tape for next year."
     },
     {
       "label": "Big Sarge's take",
-      "text": "I said after Chicago the fight was still there — and then they go to Lambeau and get run off the field. That’s the maddening part of a 1–13 team: they’ll show you something one week and nothing the next. Can’t build on that kind of inconsistency, which is why the whole staff is probably coaching for their jobs. Chargers at home next, then the finale. Play it out with pride."
+      "text": "Hollow as it sounds at 1–14, there's something to stand on here: they went toe to toe with a Chargers team playing for January and lost by two instead of getting run off the field. That's the difference between quitting and competing, and this group kept competing when the season gave them every reason not to. Buffalo comes to town to open the new year, then the finale up in New England. Finish standing up."
     }
   ],
-  "next": "Los Angeles Chargers at Miami — Sunday, Dec 27, 1:00 PM ET",
+  "next": "Buffalo Bills at Miami — Sunday, Jan 3, 2027, 1:00 PM ET",
   "hurricanes": {
     "dateRange": "CFP first round — Dec 19, 2026",
     "headline": "Miami 35, Texas Tech 33 (2OT) — on to the Fiesta Bowl",
@@ -40,7 +40,7 @@
     "next": "Fiesta Bowl (CFP quarterfinal) — Tuesday, Dec 30, in Arizona."
   },
   "source": {
-    "text": "Miami Dolphins game recap",
-    "url": "https://www.miamidolphins.com/news/game-recap-dolphins-battle-bears-in-29-23-defeat"
+    "text": "Miami Dolphins game recaps",
+    "url": "https://www.miamidolphins.com/news/"
   }
 }
